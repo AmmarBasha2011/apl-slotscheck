@@ -1,20 +1,20 @@
 {
-  "name": "slotscheck",
-  "package": "slotscheck",
-  "version": "1.0.0",
-  "title": "مكتبة slotscheck — مكتبة slotscheck للغة APL للغة APL",
-  "description": "مكتبة slotscheck للغة APL. كلمات عربية للغة APL تلف حزمة slotscheck.",
-  "entry": "slotscheck_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "slotscheck"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "slotscheck"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-slotscheck"
+ "name": "slotscheck",
+ "package": "slotscheck",
+ "version": "1.0.0",
+ "title": "مكتبة slotscheck للغة APL",
+ "description": "مكتبة slotscheck للغة APL. كلمات عربية للغة APL تلف حزمة slotscheck.",
+ "entry": "slotscheck_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "slotscheck"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "slotscheck"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-slotscheck"
 }
